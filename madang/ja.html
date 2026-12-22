@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madang 使い方ガイド</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="img/icon48.png" alt="" width="32" height="32"><span>Madang 使い方ガイド</span></div>
+    <nav class="langs" aria-label="言語"><a class="lang" href="index.html" hreflang="ko">한국어</a><a class="lang" href="en.html" hreflang="en">English</a><span class="lang is-current" aria-current="page">日本語</span><a class="lang" href="zh.html" hreflang="zh-CN">简体中文</a></nav>
+  </header>
+  <div class="layout">
+    <nav class="toc" aria-label="目次">
+      <strong>目次</strong>
+      <ul><li><a href="#g-start">はじめに</a>
+          <ul><li><a href="#dashboard">新しいタブが自分だけのダッシュボードに</a></li><li><a href="#picker-basic">ウィジェットを選ぶ</a></li><li><a href="#picker-links">よく使うサービスのリンク集</a></li><li><a href="#picker-news">国・分野別にニュースを選ぶ</a></li><li><a href="#picker-soon">準備中のウィジェット</a></li></ul></li><li><a href="#g-widgets">ウィジェット</a>
+          <ul><li><a href="#widget-bookmarks">ブックマーク</a></li><li><a href="#widget-bookmarks-edit">ブックマークの編集</a></li><li><a href="#widget-notes">メモと絵文字</a></li><li><a href="#widget-tasks">タスク</a></li><li><a href="#widget-tasks-repeat">タスクの繰り返し設定</a></li><li><a href="#widget-habit-repeat">習慣の曜日を決める</a></li><li><a href="#widget-clocks">時計</a></li><li><a href="#widget-timers">カウントダウン・カウントアップ・ポモドーロ</a></li><li><a href="#widget-countdown-edit">カウントダウンの設定</a></li><li><a href="#widget-weather">天気</a></li><li><a href="#widget-weather-edit">天気の地域を選ぶ</a></li><li><a href="#widget-converters">為替・単位換算・電卓</a></li><li><a href="#widget-rss">ニュース（RSS）</a></li></ul></li><li><a href="#g-layout">配置とスタイル</a>
+          <ul><li><a href="#widget-menu">ウィジェット メニュー</a></li><li><a href="#widget-settings">ウィジェットの設定</a></li><li><a href="#widget-background">ウィジェットの色を変える</a></li><li><a href="#move-resize">ウィジェットの移動とサイズ変更</a></li><li><a href="#dark-theme">ダークテーマ</a></li><li><a href="#app-settings">アプリの設定</a></li><li><a href="#board-search">ボードを検索</a></li></ul></li><li><a href="#g-pages">ページ</a>
+          <ul><li><a href="#page-tabs">ページの切り替え</a></li><li><a href="#page-menu">ページメニュー</a></li><li><a href="#page-settings">ページ設定</a></li><li><a href="#page-background">ページの背景</a></li><li><a href="#grid-page">グリッドページ</a></li></ul></li><li><a href="#g-tabs">タブ保存・インポート・バックアップ</a>
+          <ul><li><a href="#popup-save-tab">見ているタブを保存する</a></li><li><a href="#tab-drawer">開いているタブをまとめて保存</a></li><li><a href="#backup-import">バックアップ・復元とstart.meのインポート</a></li></ul></li><li><a href="#g-account">アカウントとPro</a>
+          <ul><li><a href="#account-signed-out">ログイン</a></li><li><a href="#account-pro">Proアカウントと同期</a></li><li><a href="#upgrade">無料とProの比較</a></li></ul></li></ul>
+    </nav>
+    <main>
+      <p class="lead">新しいタブをウィジェットのダッシュボードに変えるChrome拡張機能、Madangの機能を画面で紹介します。</p>
+    <section class="group" id="g-start">
+      <h2>はじめに</h2>
+      <section class="scene" id="dashboard">
+        <h3><a href="#dashboard">新しいタブが自分だけのダッシュボードに</a></h3>
+        <p>新しいタブを開くと、ブックマーク・タスク・メモ・天気などのウィジェットが1画面にまとまっています。</p>
+        
+        <figure class="shot"><img src="img/ja/dashboard.png" alt="新しいタブが自分だけのダッシュボードに" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="picker-basic">
+        <h3><a href="#picker-basic">ウィジェットを選ぶ</a></h3>
+        <p>右上の＋ボタンでウィジェット一覧が開きます。カテゴリとウィジェットを選ぶとプレビューが表示され、［ウィジェットを追加］で追加します。</p>
+        <ol class="steps"><li value="1">カテゴリを選びます。</li><li value="2">ウィジェットをクリックするとプレビューが出ます。</li><li value="3">［ウィジェットを追加］を押します。</li></ol>
+        <figure class="shot"><img src="img/ja/picker-basic.png" alt="ウィジェットを選ぶ" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="picker-links">
+        <h3><a href="#picker-links">よく使うサービスのリンク集</a></h3>
+        <p>AIツール、Google、Microsoft 365などのリンクを、ブックマークウィジェットとして一度に追加できます。</p>
+        
+        <figure class="shot"><img src="img/ja/picker-links.png" alt="よく使うサービスのリンク集" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="picker-news">
+        <h3><a href="#picker-news">国・分野別にニュースを選ぶ</a></h3>
+        <p>ニュースで国と分野を選ぶと、すぐに使えるニュースフィードが表示されます。</p>
+        
+        <figure class="shot"><img src="img/ja/picker-news.png" alt="国・分野別にニュースを選ぶ" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="picker-soon">
+        <h3><a href="#picker-soon">準備中のウィジェット</a></h3>
+        <p>Googleカレンダー、Google ToDo、株価などのウィジェットを準備しています。</p>
+        
+        <figure class="shot"><img src="img/ja/picker-soon.png" alt="準備中のウィジェット" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+    </section>
+    <section class="group" id="g-widgets">
+      <h2>ウィジェット</h2>
+      <section class="scene" id="widget-bookmarks">
+        <h3><a href="#widget-bookmarks">ブックマーク</a></h3>
+        <p>サイトをアイコンやリストでまとめます。ウィジェットごとに表示方法を変えられます。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-bookmarks.png" alt="ブックマーク" width="2560" height="738" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-bookmarks-edit">
+        <h3><a href="#widget-bookmarks-edit">ブックマークの編集</a></h3>
+        <p>鉛筆ボタンで編集を開き、URLを貼り付けて追加したり、並べ替えたり、まとめて削除したりできます。</p>
+        <ol class="steps"><li value="1">URLを貼り付けて追加します。</li></ol>
+        <figure class="shot"><img src="img/ja/widget-bookmarks-edit.png" alt="ブックマークの編集" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-notes">
+        <h3><a href="#widget-notes">メモと絵文字</a></h3>
+        <p>自由に書けるメモです。スマイルボタンで絵文字を挿入できます。</p>
+        <ol class="steps"><li value="1">スマイルボタンで絵文字一覧が開きます。</li></ol>
+        <figure class="shot"><img src="img/ja/widget-notes.png" alt="メモと絵文字" width="2560" height="1086" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-tasks">
+        <h3><a href="#widget-tasks">タスク</a></h3>
+        <p>チェックすると進み具合が上がります。毎日・毎週・毎月の繰り返しタスクは、その日になるとまた表示されます。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-tasks.png" alt="タスク" width="2560" height="788" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-tasks-repeat">
+        <h3><a href="#widget-tasks-repeat">タスクの繰り返し設定</a></h3>
+        <p>編集で、タスクごとに繰り返し（毎日・毎週の曜日・毎月の日付）を選びます。</p>
+        <ol class="steps"><li value="1">繰り返し方法を選びます。</li><li value="2">毎週なら曜日を選びます。</li></ol>
+        <figure class="shot"><img src="img/ja/widget-tasks-repeat.png" alt="タスクの繰り返し設定" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-habit-repeat">
+        <h3><a href="#widget-habit-repeat">習慣の曜日を決める</a></h3>
+        <p>習慣ごとに実行する曜日を決められます。休みの日は薄く表示され、続けた週の数が積み上がります。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-habit-repeat.png" alt="習慣の曜日を決める" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-clocks">
+        <h3><a href="#widget-clocks">時計</a></h3>
+        <p>デジタル時計、アナログ時計、複数の都市の時刻がわかる世界時計があります。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-clocks.png" alt="時計" width="2560" height="1050" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-timers">
+        <h3><a href="#widget-timers">カウントダウン・カウントアップ・ポモドーロ</a></h3>
+        <p>日付までの残り時間や、始めてからの経過時間を数えます。ポモドーロは集中と休憩を交互に知らせます。カウントダウン・カウントアップはProウィジェットです。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-timers.png" alt="カウントダウン・カウントアップ・ポモドーロ" width="2560" height="756" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-countdown-edit">
+        <h3><a href="#widget-countdown-edit">カウントダウンの設定</a></h3>
+        <p>クイック時間ボタンや日付で終了時刻を決め、終了時の通知と音を選びます。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-countdown-edit.png" alt="カウントダウンの設定" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-weather">
+        <h3><a href="#widget-weather">天気</a></h3>
+        <p>韓国は気象庁、それ以外はノルウェー気象局の予報で、現在の天気と5日間予報を表示します。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-weather.png" alt="天気" width="2560" height="814" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-weather-edit">
+        <h3><a href="#widget-weather-edit">天気の地域を選ぶ</a></h3>
+        <p>編集で町や都市の名前から地域を検索し、単位と予報表示を設定します。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-weather-edit.png" alt="天気の地域を選ぶ" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-converters">
+        <h3><a href="#widget-converters">為替・単位換算・電卓</a></h3>
+        <p>最新レートで通貨を換算し、長さ・温度・重さを変換し、簡単な計算ができます。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-converters.png" alt="為替・単位換算・電卓" width="2560" height="1018" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-rss">
+        <h3><a href="#widget-rss">ニュース（RSS）</a></h3>
+        <p>好きなサイトのRSSフィードを追加すると、最新記事の見出しが集まります。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-rss.png" alt="ニュース（RSS）" width="2560" height="962" loading="lazy"></figure>
+      </section>
+    </section>
+    <section class="group" id="g-layout">
+      <h2>配置とスタイル</h2>
+      <section class="scene" id="widget-menu">
+        <h3><a href="#widget-menu">ウィジェット メニュー</a></h3>
+        <p>ウィジェット右上の⋯ボタンから、設定・背景色・コピー・別ページへの移動・削除ができます。</p>
+        <ol class="steps"><li value="1">⋯ボタンを押します。</li></ol>
+        <figure class="shot"><img src="img/ja/widget-menu.png" alt="ウィジェット メニュー" width="2560" height="948" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-settings">
+        <h3><a href="#widget-settings">ウィジェットの設定</a></h3>
+        <p>タイトル、表示方法、アイコンサイズ、配置などを変更します。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-settings.png" alt="ウィジェットの設定" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-background">
+        <h3><a href="#widget-background">ウィジェットの色を変える</a></h3>
+        <p>ウィジェットごとに背景色と透明度を選べます。</p>
+        
+        <figure class="shot"><img src="img/ja/widget-background.png" alt="ウィジェットの色を変える" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="move-resize">
+        <h3><a href="#move-resize">ウィジェットの移動とサイズ変更</a></h3>
+        <p>タイトル部分をドラッグして好きな位置に移動します。グリッドページでは角をドラッグしてサイズを変えます。</p>
+        <ol class="steps"><li value="1">タイトル部分をつかんでドラッグします。</li></ol>
+        <figure class="shot"><img src="img/ja/move-resize.png" alt="ウィジェットの移動とサイズ変更" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="dark-theme">
+        <h3><a href="#dark-theme">ダークテーマ</a></h3>
+        <p>ライト・ダーク・システム設定に合わせる、から選べます。</p>
+        
+        <figure class="shot"><img src="img/ja/dark-theme.png" alt="ダークテーマ" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="app-settings">
+        <h3><a href="#app-settings">アプリの設定</a></h3>
+        <p>言語・テーマ・フォント・文字サイズを変更し、バックアップ・復元・インポートを行います。</p>
+        
+        <figure class="shot"><img src="img/ja/app-settings.png" alt="アプリの設定" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="board-search">
+        <h3><a href="#board-search">ボードを検索</a></h3>
+        <p>ウィジェット内のブックマーク・メモ・タスクをまとめて検索します。</p>
+        
+        <figure class="shot"><img src="img/ja/board-search.png" alt="ボードを検索" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+    </section>
+    <section class="group" id="g-pages">
+      <h2>ページ</h2>
+      <section class="scene" id="page-tabs">
+        <h3><a href="#page-tabs">ページの切り替え</a></h3>
+        <p>仕事用・勉強用などページを分けて使い、上部のタブですぐに切り替えます。</p>
+        <ol class="steps"><li value="1">スターを付けたページが上部のタブに表示されます。</li></ol>
+        <figure class="shot"><img src="img/ja/page-tabs.png" alt="ページの切り替え" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="page-menu">
+        <h3><a href="#page-menu">ページメニュー</a></h3>
+        <p>すべてのページを見て検索し、新しいページ（列またはグリッド）を作成します。</p>
+        <ol class="steps"><li value="1">［ページ］を押します。</li><li value="2">新しいページを作成します。</li></ol>
+        <figure class="shot"><img src="img/ja/page-menu.png" alt="ページメニュー" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="page-settings">
+        <h3><a href="#page-settings">ページ設定</a></h3>
+        <p>ページ名、背景色、列の数やグリッドのマス数を変更します。</p>
+        
+        <figure class="shot"><img src="img/ja/page-settings.png" alt="ページ設定" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="page-background">
+        <h3><a href="#page-background">ページの背景</a></h3>
+        <p>ページごとに背景色や写真を選びます。</p>
+        
+        <figure class="shot"><img src="img/ja/page-background.png" alt="ページの背景" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="grid-page">
+        <h3><a href="#grid-page">グリッドページ</a></h3>
+        <p>グリッドページでは、ウィジェットをマス目に合わせて自由に置き、サイズを変えられます。</p>
+        
+        <figure class="shot"><img src="img/ja/grid-page.png" alt="グリッドページ" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+    </section>
+    <section class="group" id="g-tabs">
+      <h2>タブ保存・インポート・バックアップ</h2>
+      <section class="scene" id="popup-save-tab">
+        <h3><a href="#popup-save-tab">見ているタブを保存する</a></h3>
+        <p>ツールバーのMadangボタンを押すと、今見ているページを好きなブックマークウィジェットに保存できます。</p>
+        
+        <figure class="shot is-popup"><img src="img/ja/popup-save-tab.png" alt="見ているタブを保存する" width="680" height="480" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="tab-drawer">
+        <h3><a href="#tab-drawer">開いているタブをまとめて保存</a></h3>
+        <p>タブ一覧で開いているタブを確認し、選んでブックマークウィジェットにまとめて保存します。</p>
+        <ol class="steps"><li value="1">タブ一覧ボタンを押します。</li></ol>
+        <figure class="shot"><img src="img/ja/tab-drawer.png" alt="開いているタブをまとめて保存" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="backup-import">
+        <h3><a href="#backup-import">バックアップ・復元とstart.meのインポート</a></h3>
+        <p>設定ですべてのページをファイルにバックアップし、復元できます。start.meのページも取り込めます。</p>
+        <ol class="steps"><li value="1">バックアップファイルをダウンロードします。</li><li value="2">バックアップファイルから復元します。</li></ol>
+        <figure class="shot"><img src="img/ja/backup-import.png" alt="バックアップ・復元とstart.meのインポート" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+    </section>
+    <section class="group" id="g-account">
+      <h2>アカウントとPro</h2>
+      <section class="scene" id="account-signed-out">
+        <h3><a href="#account-signed-out">ログイン</a></h3>
+        <p>右上のアカウントボタンからGoogleアカウントでログインします。ログインしなくても無料機能はすべて使えます。</p>
+        
+        <figure class="shot"><img src="img/ja/account-signed-out.png" alt="ログイン" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="account-pro">
+        <h3><a href="#account-pro">Proアカウントと同期</a></h3>
+        <p>Proでは複数のパソコンでページを同期でき、ページ数の制限なくProウィジェットを使えます。</p>
+        
+        <figure class="shot"><img src="img/ja/account-pro.png" alt="Proアカウントと同期" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="upgrade">
+        <h3><a href="#upgrade">無料とProの比較</a></h3>
+        <p>無料ではページ3つ（グリッド1つ）まで使えます。Proで増えるものがひと目でわかります。</p>
+        
+        <figure class="shot"><img src="img/ja/upgrade.png" alt="無料とProの比較" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+    </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madang 使用指南</title>
+  <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><img src="img/icon48.png" alt="" width="32" height="32"><span>Madang 使用指南</span></div>
+    <nav class="langs" aria-label="语言"><a class="lang" href="index.html" hreflang="ko">한국어</a><a class="lang" href="en.html" hreflang="en">English</a><a class="lang" href="ja.html" hreflang="ja">日本語</a><span class="lang is-current" aria-current="page">简体中文</span></nav>
+  </header>
+  <div class="layout">
+    <nav class="toc" aria-label="目录">
+      <strong>目录</strong>
+      <ul><li><a href="#g-start">快速上手</a>
+          <ul><li><a href="#dashboard">新标签页变成你的专属仪表板</a></li><li><a href="#picker-basic">选择小组件</a></li><li><a href="#picker-links">常用服务链接合集</a></li><li><a href="#picker-news">按国家和类别选择新闻</a></li><li><a href="#picker-soon">即将推出的小组件</a></li></ul></li><li><a href="#g-widgets">小组件</a>
+          <ul><li><a href="#widget-bookmarks">书签</a></li><li><a href="#widget-bookmarks-edit">编辑书签</a></li><li><a href="#widget-notes">笔记与表情</a></li><li><a href="#widget-tasks">任务</a></li><li><a href="#widget-tasks-repeat">设置任务重复</a></li><li><a href="#widget-habit-repeat">设置习惯的日子</a></li><li><a href="#widget-clocks">时钟</a></li><li><a href="#widget-timers">倒计时、正计时与番茄钟</a></li><li><a href="#widget-countdown-edit">设置倒计时</a></li><li><a href="#widget-weather">天气</a></li><li><a href="#widget-weather-edit">选择天气地点</a></li><li><a href="#widget-converters">汇率、单位换算与计算器</a></li><li><a href="#widget-rss">新闻（RSS）</a></li></ul></li><li><a href="#g-layout">布局与外观</a>
+          <ul><li><a href="#widget-menu">小组件菜单</a></li><li><a href="#widget-settings">小组件设置</a></li><li><a href="#widget-background">更改小组件颜色</a></li><li><a href="#move-resize">移动小组件与调整大小</a></li><li><a href="#dark-theme">深色主题</a></li><li><a href="#app-settings">应用设置</a></li><li><a href="#board-search">搜索看板</a></li></ul></li><li><a href="#g-pages">页面</a>
+          <ul><li><a href="#page-tabs">切换页面</a></li><li><a href="#page-menu">页面菜单</a></li><li><a href="#page-settings">页面设置</a></li><li><a href="#page-background">页面背景</a></li><li><a href="#grid-page">网格页面</a></li></ul></li><li><a href="#g-tabs">保存标签页、导入与备份</a>
+          <ul><li><a href="#popup-save-tab">保存当前标签页</a></li><li><a href="#tab-drawer">批量保存已打开的标签页</a></li><li><a href="#backup-import">备份、恢复与导入 start.me</a></li></ul></li><li><a href="#g-account">账户与 Pro</a>
+          <ul><li><a href="#account-signed-out">登录</a></li><li><a href="#account-pro">Pro 账户与同步</a></li><li><a href="#upgrade">免费版与 Pro 对比</a></li></ul></li></ul>
+    </nav>
+    <main>
+      <p class="lead">通过截图介绍 Madang——一款把新标签页变成小组件仪表板的 Chrome 扩展。</p>
+    <section class="group" id="g-start">
+      <h2>快速上手</h2>
+      <section class="scene" id="dashboard">
+        <h3><a href="#dashboard">新标签页变成你的专属仪表板</a></h3>
+        <p>打开新标签页，书签、任务、笔记、天气等小组件都集中在一个页面上。</p>
+        
+        <figure class="shot"><img src="img/zh/dashboard.png" alt="新标签页变成你的专属仪表板" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="picker-basic">
+        <h3><a href="#picker-basic">选择小组件</a></h3>
+        <p>点击右上角的＋按钮打开小组件列表。选择分类和小组件即可预览，点击［添加小组件］添加。</p>
+        <ol class="steps"><li value="1">选择分类。</li><li value="2">点击小组件即可预览。</li><li value="3">点击［添加小组件］。</li></ol>
+        <figure class="shot"><img src="img/zh/picker-basic.png" alt="选择小组件" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="picker-links">
+        <h3><a href="#picker-links">常用服务链接合集</a></h3>
+        <p>一次性把 AI 工具、Google、Microsoft 365 等服务链接添加为书签小组件。</p>
+        
+        <figure class="shot"><img src="img/zh/picker-links.png" alt="常用服务链接合集" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="picker-news">
+        <h3><a href="#picker-news">按国家和类别选择新闻</a></h3>
+        <p>在“新闻”中选择国家和类别，即可看到可直接使用的新闻源。</p>
+        
+        <figure class="shot"><img src="img/zh/picker-news.png" alt="按国家和类别选择新闻" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="picker-soon">
+        <h3><a href="#picker-soon">即将推出的小组件</a></h3>
+        <p>Google 日历、Google Tasks、股票等小组件正在准备中。</p>
+        
+        <figure class="shot"><img src="img/zh/picker-soon.png" alt="即将推出的小组件" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+    </section>
+    <section class="group" id="g-widgets">
+      <h2>小组件</h2>
+      <section class="scene" id="widget-bookmarks">
+        <h3><a href="#widget-bookmarks">书签</a></h3>
+        <p>以图标或列表形式收藏网站，每个小组件可单独设置显示方式。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-bookmarks.png" alt="书签" width="2560" height="738" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-bookmarks-edit">
+        <h3><a href="#widget-bookmarks-edit">编辑书签</a></h3>
+        <p>点击铅笔按钮打开编辑，可粘贴链接添加、排序或批量删除。</p>
+        <ol class="steps"><li value="1">粘贴链接并添加。</li></ol>
+        <figure class="shot"><img src="img/zh/widget-bookmarks-edit.png" alt="编辑书签" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-notes">
+        <h3><a href="#widget-notes">笔记与表情</a></h3>
+        <p>可自由书写的笔记，点击笑脸按钮插入表情。</p>
+        <ol class="steps"><li value="1">点击笑脸按钮打开表情列表。</li></ol>
+        <figure class="shot"><img src="img/zh/widget-notes.png" alt="笔记与表情" width="2560" height="1086" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-tasks">
+        <h3><a href="#widget-tasks">任务</a></h3>
+        <p>勾选后进度条会增加。每天、每周、每月重复的任务到期后会再次出现。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-tasks.png" alt="任务" width="2560" height="778" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-tasks-repeat">
+        <h3><a href="#widget-tasks-repeat">设置任务重复</a></h3>
+        <p>在编辑中为每个任务选择重复方式（每天、每周某几天、每月某日）。</p>
+        <ol class="steps"><li value="1">选择重复方式。</li><li value="2">选择每周时，再选星期几。</li></ol>
+        <figure class="shot"><img src="img/zh/widget-tasks-repeat.png" alt="设置任务重复" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-habit-repeat">
+        <h3><a href="#widget-habit-repeat">设置习惯的日子</a></h3>
+        <p>可为每个习惯设定执行的星期。休息日会变淡显示，并累计坚持的周数。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-habit-repeat.png" alt="设置习惯的日子" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-clocks">
+        <h3><a href="#widget-clocks">时钟</a></h3>
+        <p>提供数字时钟、模拟时钟，以及可查看多个城市时间的世界时钟。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-clocks.png" alt="时钟" width="2560" height="1030" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-timers">
+        <h3><a href="#widget-timers">倒计时、正计时与番茄钟</a></h3>
+        <p>计算距某天的剩余时间或开始以来的经过时间。番茄钟交替提醒专注与休息。倒计时和正计时是 Pro 小组件。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-timers.png" alt="倒计时、正计时与番茄钟" width="2560" height="798" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-countdown-edit">
+        <h3><a href="#widget-countdown-edit">设置倒计时</a></h3>
+        <p>用快捷时间按钮或日期设置结束时间，并选择结束时的通知和提示音。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-countdown-edit.png" alt="设置倒计时" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-weather">
+        <h3><a href="#widget-weather">天气</a></h3>
+        <p>韩国使用韩国气象厅、其他地区使用挪威气象局的预报，显示当前天气和5天预报。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-weather.png" alt="天气" width="2560" height="790" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-weather-edit">
+        <h3><a href="#widget-weather-edit">选择天气地点</a></h3>
+        <p>在编辑中按城镇或城市名称搜索地点，并设置单位和预报显示。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-weather-edit.png" alt="选择天气地点" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-converters">
+        <h3><a href="#widget-converters">汇率、单位换算与计算器</a></h3>
+        <p>按最新汇率换算货币，换算长度、温度、重量，还能快速计算。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-converters.png" alt="汇率、单位换算与计算器" width="2560" height="1018" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-rss">
+        <h3><a href="#widget-rss">新闻（RSS）</a></h3>
+        <p>添加喜欢的网站的 RSS 源，即可汇集最新文章标题。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-rss.png" alt="新闻（RSS）" width="2560" height="942" loading="lazy"></figure>
+      </section>
+    </section>
+    <section class="group" id="g-layout">
+      <h2>布局与外观</h2>
+      <section class="scene" id="widget-menu">
+        <h3><a href="#widget-menu">小组件菜单</a></h3>
+        <p>通过小组件右上角的⋯按钮进行设置、更改背景色、复制、移动到其他页面或删除。</p>
+        <ol class="steps"><li value="1">点击⋯按钮。</li></ol>
+        <figure class="shot"><img src="img/zh/widget-menu.png" alt="小组件菜单" width="2560" height="888" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-settings">
+        <h3><a href="#widget-settings">小组件设置</a></h3>
+        <p>更改标题、显示方式、图标大小、对齐方式等。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-settings.png" alt="小组件设置" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="widget-background">
+        <h3><a href="#widget-background">更改小组件颜色</a></h3>
+        <p>可为每个小组件选择背景色和透明度。</p>
+        
+        <figure class="shot"><img src="img/zh/widget-background.png" alt="更改小组件颜色" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="move-resize">
+        <h3><a href="#move-resize">移动小组件与调整大小</a></h3>
+        <p>拖动标题栏把小组件移到任意位置。在网格页面中拖动角落可调整大小。</p>
+        <ol class="steps"><li value="1">按住标题栏拖动。</li></ol>
+        <figure class="shot"><img src="img/zh/move-resize.png" alt="移动小组件与调整大小" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="dark-theme">
+        <h3><a href="#dark-theme">深色主题</a></h3>
+        <p>可选择浅色、深色或跟随系统。</p>
+        
+        <figure class="shot"><img src="img/zh/dark-theme.png" alt="深色主题" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="app-settings">
+        <h3><a href="#app-settings">应用设置</a></h3>
+        <p>更改语言、主题、字体和文字大小，并进行备份、恢复与导入。</p>
+        
+        <figure class="shot"><img src="img/zh/app-settings.png" alt="应用设置" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="board-search">
+        <h3><a href="#board-search">搜索看板</a></h3>
+        <p>一次搜索所有小组件中的书签、笔记和任务。</p>
+        
+        <figure class="shot"><img src="img/zh/board-search.png" alt="搜索看板" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+    </section>
+    <section class="group" id="g-pages">
+      <h2>页面</h2>
+      <section class="scene" id="page-tabs">
+        <h3><a href="#page-tabs">切换页面</a></h3>
+        <p>按工作、学习等分成不同页面，用顶部标签快速切换。</p>
+        <ol class="steps"><li value="1">加星标的页面会显示在顶部标签中。</li></ol>
+        <figure class="shot"><img src="img/zh/page-tabs.png" alt="切换页面" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="page-menu">
+        <h3><a href="#page-menu">页面菜单</a></h3>
+        <p>查看和搜索所有页面，并新建页面（分栏或网格）。</p>
+        <ol class="steps"><li value="1">点击［页面］。</li><li value="2">新建页面。</li></ol>
+        <figure class="shot"><img src="img/zh/page-menu.png" alt="页面菜单" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="page-settings">
+        <h3><a href="#page-settings">页面设置</a></h3>
+        <p>更改页面名称、背景色，以及分栏数或网格格数。</p>
+        
+        <figure class="shot"><img src="img/zh/page-settings.png" alt="页面设置" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="page-background">
+        <h3><a href="#page-background">页面背景</a></h3>
+        <p>为每个页面选择背景色或照片。</p>
+        
+        <figure class="shot"><img src="img/zh/page-background.png" alt="页面背景" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="grid-page">
+        <h3><a href="#grid-page">网格页面</a></h3>
+        <p>在网格页面中，小组件可按格子自由摆放并调整大小。</p>
+        
+        <figure class="shot"><img src="img/zh/grid-page.png" alt="网格页面" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+    </section>
+    <section class="group" id="g-tabs">
+      <h2>保存标签页、导入与备份</h2>
+      <section class="scene" id="popup-save-tab">
+        <h3><a href="#popup-save-tab">保存当前标签页</a></h3>
+        <p>点击工具栏中的 Madang 按钮，即可把当前页面保存到指定的书签小组件。</p>
+        
+        <figure class="shot is-popup"><img src="img/zh/popup-save-tab.png" alt="保存当前标签页" width="680" height="480" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="tab-drawer">
+        <h3><a href="#tab-drawer">批量保存已打开的标签页</a></h3>
+        <p>在标签抽屉中查看已打开的标签页，选中后一次保存到书签小组件。</p>
+        <ol class="steps"><li value="1">点击标签抽屉按钮。</li></ol>
+        <figure class="shot"><img src="img/zh/tab-drawer.png" alt="批量保存已打开的标签页" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="backup-import">
+        <h3><a href="#backup-import">备份、恢复与导入 start.me</a></h3>
+        <p>在设置中把所有页面备份为文件并恢复，也可以导入 start.me 页面。</p>
+        <ol class="steps"><li value="1">下载备份文件。</li><li value="2">从备份文件恢复。</li></ol>
+        <figure class="shot"><img src="img/zh/backup-import.png" alt="备份、恢复与导入 start.me" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+    </section>
+    <section class="group" id="g-account">
+      <h2>账户与 Pro</h2>
+      <section class="scene" id="account-signed-out">
+        <h3><a href="#account-signed-out">登录</a></h3>
+        <p>通过右上角的账户按钮用 Google 账号登录。不登录也能使用全部免费功能。</p>
+        
+        <figure class="shot"><img src="img/zh/account-signed-out.png" alt="登录" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="account-pro">
+        <h3><a href="#account-pro">Pro 账户与同步</a></h3>
+        <p>Pro 可在多台电脑间同步页面，不限页面数量，并可使用 Pro 小组件。</p>
+        
+        <figure class="shot"><img src="img/zh/account-pro.png" alt="Pro 账户与同步" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+      <section class="scene" id="upgrade">
+        <h3><a href="#upgrade">免费版与 Pro 对比</a></h3>
+        <p>免费版最多可用3个页面（1个网格页面）。一眼看清 Pro 增加了什么。</p>
+        
+        <figure class="shot"><img src="img/zh/upgrade.png" alt="免费版与 Pro 对比" width="2560" height="1600" loading="lazy"></figure>
+      </section>
+    </section>
+    </main>
+  </div>
+</body>
+</html>
