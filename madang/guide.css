@@ -1,4 +1,4 @@
-/* 마당 사용 안내 페이지. 원본은 tools/screenshots/guide.css, build_guide.mjs가 guide/로 복사한다. */
+/* 마당 사용 안내 페이지. 고칠 파일은 tools/screenshots/guide.css이고, build_guide.mjs가 guide/로 복사한다. */
 :root {
     --bg: #f4f6fa;
     --card: #fff;
